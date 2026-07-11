@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WhisprHome</string>
+    <string name="accessibility_service_description">WhisprHome detects when you focus a text field so the floating mic can appear, and inserts transcribed text into that field. It does not read passwords or screen content beyond focus and text insertion.</string>
+    <string name="bubble_notification_title">WhisprHome ready</string>
+    <string name="bubble_notification_text">Floating mic is active. Tap a text field to show it.</string>
+    <string name="bubble_recording">Listening…</string>
+    <string name="bubble_transcribing">Transcribing…</string>
+    <string name="setup_title">WhisprHome</string>
+    <string name="setup_subtitle">Dictate into any app using Parakeet on your home PC over Tailscale.</string>
+    <string name="server_url_hint">http://100.x.y.z:8787</string>
+    <string name="api_key_hint">Bridge API key (same as PC)</string>
+    <string name="api_key_label">Bridge API key</string>
+    <string name="paste_setup">Paste setup</string>
+    <string name="save">Save</string>
+    <string name="check_server">Check server</string>
+    <string name="start_bubble">Start floating mic</string>
+    <string name="stop_bubble">Stop floating mic</string>
+    <string name="grant_overlay">Allow display over other apps</string>
+    <string name="grant_accessibility">Enable accessibility service</string>
+    <string name="grant_mic">Allow microphone</string>
+    <string name="grant_notifications">Allow notifications</string>
+    <string name="status_ready">All set — open any text field and tap the mic.</string>
+    <string name="last_transcript_label">Last transcript</string>
+    <string name="transcript_history_label">Transcript history</string>
+    <string name="history_retention_label">Keep history for</string>
+    <string name="bubble_size_label">Floating mic size</string>
+    <string name="clear_history">Clear history</string>
+</resources>

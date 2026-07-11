@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_deep">#0F1A17</color>
+    <color name="bg_panel">#16241F</color>
+    <color name="bg_panel_elevated">#1D3029</color>
+    <color name="accent">#3DDC97</color>
+    <color name="accent_dim">#2A9A6A</color>
+    <color name="accent_recording">#FF6B4A</color>
+    <color name="text_primary">#F2F7F4</color>
+    <color name="text_secondary">#A8BDB3</color>
+    <color name="stroke">#2E463C</color>
+    <color name="bubble_fill">#1A2E27</color>
+    <color name="bubble_ring">#3DDC97</color>
+    <color name="ic_launcher_background">#0F1A17</color>
+</resources>

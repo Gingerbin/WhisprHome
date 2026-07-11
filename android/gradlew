@@ -1,0 +1,15 @@
+#!/bin/sh
+#
+# Minimal Gradle wrapper bootstrap. Prefer opening android/ in Android Studio.
+#
+
+DIR=$(cd "$(dirname "$0")" && pwd)
+JAR="$DIR/gradle/wrapper/gradle-wrapper.jar"
+PROPS="$DIR/gradle/wrapper/gradle-wrapper.properties"
+
+if [ ! -f "$JAR" ]; then
+  echo "Missing gradle-wrapper.jar. Open this folder in Android Studio to sync."
+  exit 1
+fi
+
+exec java -classpath "$JAR" org.gradle.wrapper.GradleWrapperMain "$@"
